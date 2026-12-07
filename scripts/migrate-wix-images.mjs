@@ -59,7 +59,7 @@ async function main() {
     // Swap every occurrence of the bare Wix URL (both quote styles) for the
     // new self-hosted path. content.ts references each image URL verbatim
     // in one or more places (heroImg/aboutImg exports, galleryImages array).
-    content = content.split(`'${url}~mv2.jpg'`).join(`'/images/${file}'`);
+    content = content.split(`'${url}'`).join(`'/images/${file}'`);
   }
   await writeFile(CONTENT_FILE, content);
 
