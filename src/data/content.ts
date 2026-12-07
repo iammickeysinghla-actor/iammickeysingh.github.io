@@ -24,7 +24,8 @@ export const films: Film[] = [
 export const comingSoon = {
   eyebrow: "Sunset III · Next",
   title: 'In Another Life, Tonight',
-  meta: 'Short Film  ·  In Post-Production  ·  Summer 2026',
+  meta: 'Short Film  ·  Complete  ·  Summer 2027 Release Planned',
+  url: 'https://inanotherlifetonight.com',
 };
 
 export interface Credit {

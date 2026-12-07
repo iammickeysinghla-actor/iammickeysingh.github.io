@@ -154,7 +154,24 @@ export default function FilmsSection() {
             <div style={{ fontFamily: 'var(--serif)', fontSize: '1.8rem', fontWeight: 300, color: 'var(--white)', marginBottom: 6, fontStyle: 'italic' }}>
               {comingSoon.title}
             </div>
-            <div style={{ fontSize: '0.62rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--muted)' }}>{comingSoon.meta}</div>
+            <div style={{ fontSize: '0.62rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--muted)', marginBottom: 10 }}>
+              {comingSoon.meta}
+            </div>
+            <a
+              href={comingSoon.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                fontSize: '0.62rem',
+                letterSpacing: '0.15em',
+                textTransform: 'uppercase',
+                color: 'var(--coral-light)',
+                borderBottom: '1px solid rgba(119,231,254,0.4)',
+                paddingBottom: 2,
+              }}
+            >
+              Learn More ↗
+            </a>
           </div>
           <div
             style={{
