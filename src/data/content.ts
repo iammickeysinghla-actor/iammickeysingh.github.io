@@ -1,5 +1,5 @@
-export const heroImg = 'https://static.wixstatic.com/media/3ac143_93c70562e358407696de2242af984657~mv2.jpg';
-export const aboutImg = 'https://static.wixstatic.com/media/3ac143_06976ca24bea44db87db4df57976dbf1~mv2.jpg';
+export const heroImg = '/images/hero.jpg';
+export const aboutImg = '/images/about.jpg';
 export const reelVideoId = '__G6yFm80dI';
 export const resumeUrl = '/documents/mickey-singh-resume.pdf';
 export const resumePageImages = ['/documents/resume-page-1.jpg', '/documents/resume-page-2.jpg'];
@@ -72,19 +72,19 @@ export const stats = [
 ];
 
 export const galleryImages: { src: string; objectPosition?: string }[] = [
-  { src: 'https://static.wixstatic.com/media/3ac143_06976ca24bea44db87db4df57976dbf1~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_090535fdb9104392b2edc44477caf9e6~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_cbe6fe5a2d95488bb3270a213a2ab286~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_c2a2b83c413e42269e0e97fb164cfc8e~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_9c8259fbcee042d799418743710b230e~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_bb5aada6198644ad8d2519d62cd8b80a~mv2.jpg', objectPosition: '30% top' },
-  { src: 'https://static.wixstatic.com/media/12dbc3_d7583fbfa94d4ca4ab52dff6c3444655~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_e16170111afb426db2257e3013d71278~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_6640a54172b846b0a8db803f026c99ff~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_93c70562e358407696de2242af984657~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_0cbbec74ca434ee3ab52b588cd0ad631~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_21282b33dd034e25aa7fbd5f820a7574~mv2.jpg' },
-  { src: 'https://static.wixstatic.com/media/3ac143_398d379c1e61463c9aeb32402ccc400d~mv2.jpg' },
+  { src: '/images/about.jpg' },
+  { src: '/images/gallery-02.jpg' },
+  { src: '/images/gallery-03.jpg' },
+  { src: '/images/gallery-04.jpg' },
+  { src: '/images/gallery-05.jpg' },
+  { src: '/images/gallery-06.jpg', objectPosition: '30% top' },
+  { src: '/images/gallery-07.jpg' },
+  { src: '/images/gallery-08.jpg' },
+  { src: '/images/gallery-09.jpg' },
+  { src: '/images/hero.jpg' },
+  { src: '/images/gallery-10.jpg' },
+  { src: '/images/gallery-11.jpg' },
+  { src: '/images/gallery-12.jpg' },
 ];
 
 export interface Training {
