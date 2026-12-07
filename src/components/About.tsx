@@ -22,7 +22,7 @@ export default function About() {
           </p>
           <p className="bio-p">
             He runs <strong>Sunset III</strong>, his own production company, writing, producing, and sometimes casting his own
-            work — including his debut short <em>In Another Life, Tonight</em>, in post-production for summer 2026 — and trains
+            work — including his debut short <em>In Another Life, Tonight</em>, complete and planning a summer 2027 release — and trains
             continuously at <strong>The Acting Center</strong>, with additional training at <strong>Juilliard Extension</strong>,{' '}
             <strong>T. Schreiber Studio</strong> (Shakespeare), and the <strong>Meisner Technique Studio</strong>.
           </p>
