@@ -1,4 +1,4 @@
-import { contactEmail, socials } from '../data/content';
+import { socials } from '../data/content';
 
 export default function Contact({ onOpenResume }: { onOpenResume: () => void }) {
   return (
@@ -9,12 +9,10 @@ export default function Contact({ onOpenResume }: { onOpenResume: () => void }) 
           Let's <em>Work</em>
         </h2>
         <p className="contact-body fade">
-          For casting inquiries, representation, or collaboration —<br />
-          reach out directly.
+          For casting inquiries or collaboration,
+          <br />
+          reach out to my team above.
         </p>
-        <a href={`mailto:${contactEmail}`} className="c-email fade">
-          {contactEmail}
-        </a>
         <div className="socials fade" style={{ display: 'flex', justifyContent: 'center', gap: 16, flexWrap: 'wrap', marginTop: 0 }}>
           {socials.map((s) => (
             <a href={s.href} target="_blank" rel="noopener noreferrer" key={s.label}>
