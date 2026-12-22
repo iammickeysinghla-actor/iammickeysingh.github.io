@@ -1,4 +1,4 @@
-import { channelUrl, comingSoon, films } from '../data/content';
+import { channelUrl, films, upcoming } from '../data/content';
 import { useYoutubeStats } from '../hooks/useYoutubeStats';
 import DeckCarousel, { type CarouselItem } from './DeckCarousel';
 import ErrorBoundary from './ErrorBoundary';
@@ -122,70 +122,74 @@ export default function FilmsSection() {
           </div>
         </ErrorBoundary>
 
-        <div
-          className="coming-soon-bar fade"
-          style={{
-            marginTop: 40,
-            paddingTop: 36,
-            borderTop: '1px solid rgba(245,244,242,0.12)',
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            flexWrap: 'wrap',
-            gap: 16,
-          }}
-        >
-          <div>
+        <div style={{ marginTop: 40 }}>
+          {upcoming.map((item) => (
             <div
+              key={item.title}
+              className="coming-soon-bar fade"
               style={{
-                fontSize: '0.58rem',
-                letterSpacing: '0.28em',
-                textTransform: 'uppercase',
-                color: 'var(--coral-light)',
-                marginBottom: 8,
+                paddingTop: 36,
+                borderTop: '1px solid rgba(245,244,242,0.12)',
                 display: 'flex',
+                justifyContent: 'space-between',
                 alignItems: 'center',
-                gap: 10,
+                flexWrap: 'wrap',
+                gap: 16,
               }}
             >
-              <span style={{ display: 'block', width: 18, height: 1, background: 'var(--coral-light)' }} />
-              {comingSoon.eyebrow}
+              <div>
+                <div
+                  style={{
+                    fontSize: '0.58rem',
+                    letterSpacing: '0.28em',
+                    textTransform: 'uppercase',
+                    color: 'var(--coral-light)',
+                    marginBottom: 8,
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 10,
+                  }}
+                >
+                  <span style={{ display: 'block', width: 18, height: 1, background: 'var(--coral-light)' }} />
+                  {item.eyebrow}
+                </div>
+                <div style={{ fontFamily: 'var(--serif)', fontSize: '1.8rem', fontWeight: 300, color: 'var(--white)', marginBottom: 6, fontStyle: 'italic' }}>
+                  {item.title}
+                </div>
+                <div style={{ fontSize: '0.62rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--muted)', marginBottom: 10 }}>
+                  {item.meta}
+                </div>
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: '0.62rem',
+                    letterSpacing: '0.15em',
+                    textTransform: 'uppercase',
+                    color: 'var(--coral-light)',
+                    borderBottom: '1px solid rgba(119,231,254,0.4)',
+                    paddingBottom: 2,
+                  }}
+                >
+                  Learn More ↗
+                </a>
+              </div>
+              <div
+                style={{
+                  fontSize: '0.6rem',
+                  letterSpacing: '0.2em',
+                  textTransform: 'uppercase',
+                  color: 'var(--white)',
+                  border: '1px solid rgba(245,244,242,0.25)',
+                  padding: '11px 22px',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                Coming Soon
+              </div>
             </div>
-            <div style={{ fontFamily: 'var(--serif)', fontSize: '1.8rem', fontWeight: 300, color: 'var(--white)', marginBottom: 6, fontStyle: 'italic' }}>
-              {comingSoon.title}
-            </div>
-            <div style={{ fontSize: '0.62rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--muted)', marginBottom: 10 }}>
-              {comingSoon.meta}
-            </div>
-            <a
-              href={comingSoon.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                fontSize: '0.62rem',
-                letterSpacing: '0.15em',
-                textTransform: 'uppercase',
-                color: 'var(--coral-light)',
-                borderBottom: '1px solid rgba(119,231,254,0.4)',
-                paddingBottom: 2,
-              }}
-            >
-              Learn More ↗
-            </a>
-          </div>
-          <div
-            style={{
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              textTransform: 'uppercase',
-              color: 'var(--white)',
-              border: '1px solid rgba(245,244,242,0.25)',
-              padding: '11px 22px',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            Coming Soon
-          </div>
+          ))}
         </div>
       </div>
     </section>
