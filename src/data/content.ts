@@ -21,12 +21,20 @@ export const films: Film[] = [
   { id: 'GIkJUjCeVUo', title: 'The Anatomy of Assembly', role: 'Writer · Director · Producer', alt: 'The Anatomy of Assembly' },
 ];
 
-export const comingSoon = {
-  eyebrow: "Sunset III · Next",
-  title: 'In Another Life, Tonight',
-  meta: 'Short Film  ·  Complete  ·  Summer 2027 Release Planned',
-  url: 'https://inanotherlifetonight.com',
-};
+export const upcoming = [
+  {
+    eyebrow: 'Sunset III · Next',
+    title: 'In Another Life, Tonight',
+    meta: 'Short Film  ·  Complete  ·  Summer 2027 Release Planned',
+    url: 'https://inanotherlifetonight.com',
+  },
+  {
+    eyebrow: 'Sunset III · Next',
+    title: 'We Live in LA',
+    meta: 'Short Film  ·  Pre-Production  ·  Slated to Shoot Early 2027',
+    url: 'https://weliveinla.iammickeysingh.com/',
+  },
+];
 
 export interface Credit {
   title: string;
